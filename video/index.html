@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>30 秒 Codex × Git × GitHub 代码协同实验</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div class="ambient ambient-a" aria-hidden="true"></div>
+      <div class="ambient ambient-b" aria-hidden="true"></div>
+      <div class="grid-overlay" aria-hidden="true"></div>
+
+      <header class="hud">
+        <div class="brand">
+          <span class="brand-mark">C</span>
+          <span>CODEX <i>×</i> GIT <i>×</i> GITHUB</span>
+        </div>
+        <div class="clock"><strong id="clock-time">00:00</strong><span>/ 00:30</span></div>
+      </header>
+
+      <nav class="pipeline" id="pipeline" aria-label="流程阶段">
+        <span data-stage="0">01 需求</span><b></b>
+        <span data-stage="1">02 代码</span><b></b>
+        <span data-stage="2">03 版本</span><b></b>
+        <span data-stage="3">04 协作</span><b></b>
+        <span data-stage="4">05 完成</span>
+      </nav>
+
+      <main class="stage">
+        <section class="scene scene-demand">
+          <div class="scene-label">01 / REAL REQUEST</div>
+          <div class="demand-layout">
+            <div class="demand-copy">
+              <p class="kicker">真实需求</p>
+              <h1>把一次开发过程<br /><em>压缩成 30 秒视频</em></h1>
+              <p class="lead">让初学者一眼看懂：一句话如何经过 Codex、Git 和 GitHub，变成可以交付的成果。</p>
+            </div>
+            <div class="prompt-panel">
+              <div class="panel-bar"><span>GPT + CODEX</span><span class="live-pill">LIVE</span></div>
+              <p class="prompt-text"><span id="demand-typing"></span><span class="caret" id="demand-caret"></span></p>
+              <div class="prompt-meta">自然语言需求 → 可执行任务</div>
+            </div>
+          </div>
+          <div class="proof-row">
+            <div class="proof-chip" data-at="2350"><b>30s</b><span>最终视频时长</span></div>
+            <div class="proof-chip" data-at="2750"><b>720p</b><span>清晰可播放</span></div>
+            <div class="proof-chip" data-at="3150"><b>1 repo</b><span>源码与产物同仓</span></div>
+          </div>
+        </section>
+
+        <section class="scene scene-code">
+          <div class="scene-label">02 / CODEX WRITES &amp; VERIFIES</div>
+          <div class="workspace">
+            <div class="window editor-window">
+              <div class="window-bar">
+                <span class="dots"><i></i><i></i><i></i></span>
+                <span>video/index.html</span><span class="bar-tag">Codex</span>
+              </div>
+              <pre id="code-output" class="code-output"></pre>
+            </div>
+            <div class="window preview-window">
+              <div class="window-bar">
+                <span class="dots"><i></i><i></i><i></i></span>
+                <span>本地预览</span><span class="bar-tag success-tag">LIVE</span>
+              </div>
+              <div class="preview-body">
+                <div class="preview-head">
+                  <div><p>学习工作台</p><h3>基础环境</h3></div>
+                  <strong id="preview-count">0 / 4</strong>
+                </div>
+                <div class="preview-track"><span id="preview-fill"></span></div>
+                <div class="preview-list">
+                  <div class="preview-item"><i>01</i><span>基础环境</span><b>完成</b></div>
+                  <div class="preview-item"><i>02</i><span>分支与 PR</span><b>完成</b></div>
+                  <div class="preview-item"><i>03</i><span>Issue 驱动开发</span><b>完成</b></div>
+                  <div class="preview-item"><i>04</i><span>自动化与发布</span><b>完成</b></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="check-strip" id="check-strip">
+            <span class="terminal-mark">$</span><code>node --check video/app.js</code>
+            <strong id="check-result">waiting</strong>
+          </div>
+        </section>
+
+        <section class="scene scene-git">
+          <div class="scene-label">03 / GIT SAVES A VERSION</div>
+          <div class="git-layout">
+            <div class="window terminal-window">
+              <div class="window-bar">
+                <span class="dots"><i></i><i></i><i></i></span>
+                <span>PowerShell · codex-github-test</span><span class="bar-tag">Git</span>
+              </div>
+              <pre id="terminal-output" class="terminal-output"></pre>
+            </div>
+            <aside class="commit-card" id="commit-card">
+              <p class="card-kicker">VERSION SAVED</p>
+              <h3>一个提交，一份可回滚的历史</h3>
+              <div class="commit-row"><span>branch</span><strong>feature/issue-4-code-video</strong></div>
+              <div class="commit-row"><span>remote</span><strong>origin</strong></div>
+              <div class="commit-row"><span>status</span><strong class="green">pushed ✓</strong></div>
+              <p class="card-note">命令来自当前仓库的真实工作流。</p>
+            </aside>
+          </div>
+        </section>
+
+        <section class="scene scene-github">
+          <div class="scene-label">04 / GITHUB COORDINATES THE WORK</div>
+          <div class="gh-shell">
+            <div class="gh-topbar">
+              <span class="dots"><i></i><i></i><i></i></span>
+              <span class="gh-url">github.com/Tang-git-1987/codex-github-test</span><span class="gh-live">GitHub</span>
+            </div>
+            <div class="gh-body">
+              <div class="gh-title-row">
+                <div><p>ISSUE #4 → PULL REQUEST</p><h3>制作 30 秒代码交互视频</h3></div>
+                <span class="state-pill" id="gh-state">Open</span>
+              </div>
+              <div class="flow-track">
+                <div class="flow-node"><b>Issue #4</b><span>需求</span></div><div class="flow-line"></div>
+                <div class="flow-node"><b>Branch</b><span>隔离修改</span></div><div class="flow-line"></div>
+                <div class="flow-node"><b>Pull Request</b><span>检查变更</span></div><div class="flow-line"></div>
+                <div class="flow-node"><b>Checks</b><span>自动验证</span></div><div class="flow-line"></div>
+                <div class="flow-node"><b>Merge</b><span>进入 main</span></div>
+              </div>
+              <div class="checks-panel">
+                <div class="check-row"><span>video syntax check</span><strong id="check-a">Queued</strong></div>
+                <div class="check-row"><span>MP4 时长与分辨率校验</span><strong id="check-b">Queued</strong></div>
+              </div>
+              <div class="merge-banner" id="merge-banner">✓ Merged into main · Closes #4</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="scene scene-finish">
+          <div class="finish-inner">
+            <div class="finish-badge">DELIVERED IN 30 SECONDS</div>
+            <h1>从一句话需求，到<br /><em>可播放的代码成果</em></h1>
+            <div class="finish-metrics">
+              <div class="metric"><strong>1</strong><span>个真实需求</span></div>
+              <div class="metric"><strong>5</strong><span>个协作阶段</span></div>
+              <div class="metric"><strong>30s</strong><span>最终视频</span></div>
+              <div class="metric"><strong>1 MP4</strong><span>仓库可交付物</span></div>
+            </div>
+            <div class="stack-row"><span>Codex 写代码</span><i>→</i><span>Git 保存版本</span><i>→</i><span>GitHub 协作与交付</span></div>
+            <p class="finish-url">源码与视频保存在 github.com/Tang-git-1987/codex-github-test</p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="timeline"><span id="timeline-fill"></span></div>
+        <div class="footer-meta">
+          <span>REAL WORKFLOW · CODEX × GIT × GITHUB</span>
+          <span id="mode-hint">SPACE 暂停 / 继续 · R 重播</span>
+        </div>
+      </footer>
+
+      <div class="replay-layer" id="replay-layer">
+        <button id="replay-button" type="button">重播 30 秒</button>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
