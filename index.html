@@ -33,9 +33,24 @@
         <li class="done">Git 已配置</li>
         <li class="done">SSH 已认证</li>
         <li class="done">仓库已推送</li>
-        <li class="done">网页正在开发</li>
-        <li>等待下一次提交</li>
+        <li class="done">网页已开发</li>
+        <li class="done">分支工作流已开始</li>
       </ul>
+
+      <section class="learning-log" aria-labelledby="learning-log-title">
+        <div class="log-heading">
+          <span class="badge">FEATURE BRANCH</span>
+          <h2 id="learning-log-title">今日学习记录</h2>
+        </div>
+        <p>
+          在独立分支中完成页面更新，随后通过 Pull Request 检查并合并到
+          <code>main</code>。
+        </p>
+        <div class="log-item">
+          <time datetime="2026-12-14">12 月 14 日</time>
+          <span>建立 Codex × Git × GitHub 基础工作流</span>
+        </div>
+      </section>
 
       <button id="check-button" type="button">运行状态检查</button>
       <p id="status-message" class="status" role="status" aria-live="polite">
@@ -46,3 +61,4 @@
     <script src="app.js"></script>
   </body>
 </html>
+

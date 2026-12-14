@@ -22,3 +22,7 @@
 - `index.html`：页面结构
 - `styles.css`：页面样式
 - `app.js`：状态检查交互
+
+## 分支练习
+
+本次页面更新在 `feature/learning-log` 分支中完成，并通过 Pull Request 合并流程验证团队协作方式。
