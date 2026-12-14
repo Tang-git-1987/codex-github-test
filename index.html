@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Tang-git-1987 的 Codex 与 GitHub 学习工作台" />
+    <title>我的 Codex × GitHub 学习工作台</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="orb orb-one" aria-hidden="true"></div>
+    <div class="orb orb-two" aria-hidden="true"></div>
+
+    <main class="card">
+      <p class="eyebrow">CODEX × GITHUB</p>
+      <h1>我的学习工作流</h1>
+      <p class="subtitle">
+        从本机代码到 GitHub 仓库，第一次完整开发与推送流程已经打通。
+      </p>
+
+      <section class="progress" aria-labelledby="progress-title">
+        <div class="progress-head">
+          <span id="progress-title">基础环境</span>
+          <strong id="progress-text">5 / 6</strong>
+        </div>
+        <div class="progress-track" aria-hidden="true">
+          <span class="progress-bar"></span>
+        </div>
+      </section>
+
+      <ul class="steps">
+        <li class="done">Codex 已启用</li>
+        <li class="done">Git 已配置</li>
+        <li class="done">SSH 已认证</li>
+        <li class="done">仓库已推送</li>
+        <li class="done">网页正在开发</li>
+        <li>等待下一次提交</li>
+      </ul>
+
+      <button id="check-button" type="button">运行状态检查</button>
+      <p id="status-message" class="status" role="status" aria-live="polite">
+        点击按钮，检查这个页面的运行状态。
+      </p>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
