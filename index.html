@@ -15,13 +15,13 @@
       <p class="eyebrow">CODEX × GITHUB</p>
       <h1>我的学习工作流</h1>
       <p class="subtitle">
-        从本机代码到 GitHub 仓库，第一次完整开发与推送流程已经打通。
+        从本机代码到 GitHub 仓库，已经完成基础环境、分支和 Pull Request 工作流。
       </p>
 
       <section class="progress" aria-labelledby="progress-title">
         <div class="progress-head">
           <span id="progress-title">基础环境</span>
-          <strong id="progress-text">5 / 6</strong>
+          <strong id="progress-text">6 / 6</strong>
         </div>
         <div class="progress-track" aria-hidden="true">
           <span class="progress-bar"></span>
@@ -52,6 +52,48 @@
         </div>
       </section>
 
+      <section class="roadmap" aria-labelledby="roadmap-title">
+        <div class="roadmap-heading">
+          <span class="badge badge-blue">ROADMAP</span>
+          <h2 id="roadmap-title">学习路线图</h2>
+        </div>
+
+        <ol class="roadmap-list">
+          <li class="roadmap-item completed">
+            <span class="roadmap-index">01</span>
+            <div class="roadmap-copy">
+              <strong>基础环境</strong>
+              <p>Codex、Git、SSH 与首次推送</p>
+            </div>
+            <span class="roadmap-state">已完成</span>
+          </li>
+          <li class="roadmap-item completed">
+            <span class="roadmap-index">02</span>
+            <div class="roadmap-copy">
+              <strong>分支与 PR</strong>
+              <p>独立分支开发、Pull Request 与合并</p>
+            </div>
+            <span class="roadmap-state">已完成</span>
+          </li>
+          <li class="roadmap-item current" aria-current="step">
+            <span class="roadmap-index">03</span>
+            <div class="roadmap-copy">
+              <strong>Issue 驱动开发</strong>
+              <p>用 Issue 描述需求，并在 PR 中自动关闭</p>
+            </div>
+            <span class="roadmap-state">进行中</span>
+          </li>
+          <li class="roadmap-item upcoming">
+            <span class="roadmap-index">04</span>
+            <div class="roadmap-copy">
+              <strong>自动化与发布</strong>
+              <p>持续集成、自动检查与网站部署</p>
+            </div>
+            <span class="roadmap-state">待开始</span>
+          </li>
+        </ol>
+      </section>
+
       <button id="check-button" type="button">运行状态检查</button>
       <p id="status-message" class="status" role="status" aria-live="polite">
         点击按钮，检查这个页面的运行状态。
@@ -61,4 +103,6 @@
     <script src="app.js"></script>
   </body>
 </html>
+
+
 
