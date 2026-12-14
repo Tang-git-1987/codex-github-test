@@ -30,3 +30,30 @@
 ## Issue 驱动开发
 
 Issue #2 用于跟踪学习路线图功能。开发在 `feature/issue-2-learning-roadmap` 分支完成，并在 Pull Request 中使用 `Closes #2` 在合并后自动关闭 Issue。
+
+## 30 秒代码交互视频
+
+![30 秒代码交互视频封面](video/poster.jpg)
+
+[▶ 播放 30 秒 MP4 视频](video/codex-github-30s.mp4)
+
+这个视频把一次真实开发流程压缩为五个阶段：
+
+1. 真实需求
+2. Codex 编写并验证代码
+3. Git 保存版本
+4. GitHub 通过 Issue 与 Pull Request 协作
+5. 交付可播放的视频成果
+
+视频规格：1280×720、30fps、900 帧、H.264、时长 30.000 秒。
+
+### 交互源码
+
+在浏览器中打开 `video/index.html`，按空格键暂停或继续，按 `R` 重播。
+
+### 重新生成视频
+
+```powershell
+$env:FFMPEG_PATH = "C:\path\to\ffmpeg.exe"
+node scripts/render-video.mjs
+```
