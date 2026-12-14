@@ -26,3 +26,7 @@
 ## 分支练习
 
 本次页面更新在 `feature/learning-log` 分支中完成，并通过 Pull Request 合并流程验证团队协作方式。
+
+## Issue 驱动开发
+
+Issue #2 用于跟踪学习路线图功能。开发在 `feature/issue-2-learning-roadmap` 分支完成，并在 Pull Request 中使用 `Closes #2` 在合并后自动关闭 Issue。
